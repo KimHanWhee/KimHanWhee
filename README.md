@@ -31,8 +31,8 @@ Here are some ideas to get you started:
 
 ### 🚧 Currently Working On
 
-**[Subject:NULL](https://github.com/KimHanWhee/Subject-NULL)**  
-스펠 오브를 사용하여 적을 물리치는 탑 다운 슈팅 게임
+**[Augmentation-alkkagi](https://github.com/KimHanWhee/augmentation-alkkagi)**  
+매 라운드 마다 특수능력을 선택하여 승부하는 증강 알까기 게임
 
 ---
 
